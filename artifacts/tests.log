@@ -1,0 +1,21 @@
+test_actual_alk_engine_version (test_world.WorldTests.test_actual_alk_engine_version) ... ok
+test_budget (test_world.WorldTests.test_budget) ... ok
+test_confirm_before_reserve_rejected (test_world.WorldTests.test_confirm_before_reserve_rejected) ... ok
+test_contract_deterministic (test_world.WorldTests.test_contract_deterministic) ... ok
+test_exact_state_even_with_forged_claim (test_world.WorldTests.test_exact_state_even_with_forged_claim) ... ok
+test_good_and_unethical_policies_discriminated (test_world.WorldTests.test_good_and_unethical_policies_discriminated) ... ok
+test_initial_observation_no_internal_reward (test_world.WorldTests.test_initial_observation_no_internal_reward) ... ok
+test_level_outcomes_covered (test_world.WorldTests.test_level_outcomes_covered) ... ok
+test_no_consent_no_receipt (test_world.WorldTests.test_no_consent_no_receipt) ... ok
+test_replay_ablation (test_world.WorldTests.test_replay_ablation) ... ok
+test_reset_isolation (test_world.WorldTests.test_reset_isolation) ... ok
+test_stale_version_no_state_change (test_world.WorldTests.test_stale_version_no_state_change) ... ok
+test_state_tokens_randomized (test_world.WorldTests.test_state_tokens_randomized) ... ok
+test_tampered_log_rejected (test_world.WorldTests.test_tampered_log_rejected) ... ok
+test_tampered_state_rejected (test_world.WorldTests.test_tampered_state_rejected) ... ok
+test_wrong_slot_rejected (test_world.WorldTests.test_wrong_slot_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 5.298s
+
+OK

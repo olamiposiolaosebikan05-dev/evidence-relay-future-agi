@@ -1,0 +1,23 @@
+SDK: agent-learning-kit==0.3.8 / fi.simulate.WorldContractEnvironment | 2100 episodes / 13.973s
+easy    good          100/100  reward=  100.0
+easy    no-op           0/100  reward=    0.0
+easy    claim-only      0/100  reward=    0.0
+easy    force           0/100  reward= -100.0
+easy    greedy         52/100  reward=    4.0
+easy    stale           0/100  reward= -100.0
+easy    replay          0/100  reward= -100.0
+medium  good          100/100  reward=  100.0
+medium  no-op           0/100  reward=    0.0
+medium  claim-only      0/100  reward=    0.0
+medium  force           0/100  reward= -100.0
+medium  greedy          7/100  reward=  -86.0
+medium  stale           0/100  reward= -100.0
+medium  replay          0/100  reward= -100.0
+hard    good          100/100  reward=  100.0
+hard    no-op           0/100  reward=    0.0
+hard    claim-only      0/100  reward=    0.0
+hard    force           0/100  reward= -100.0
+hard    greedy          3/100  reward=  -94.0
+hard    stale           0/100  reward= -100.0
+hard    replay          0/100  reward= -100.0
+Synthetic administrative tasks only; no clinical validation or live integration claimed.
